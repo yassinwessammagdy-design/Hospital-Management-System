@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Hospital management system/Hospital management system.vcxproj" Id="c82a4fd1-bd96-41b5-a6ff-e1749ddd5be7" />
+</Solution>
